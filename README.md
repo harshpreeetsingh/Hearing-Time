@@ -1,23 +1,22 @@
 # Hearing Time
 
-Hearing Time is a calm, privacy-first sound-exposure coach. This first web prototype communicates the core product idea with a weekly sound allowance, exposure trend, a practical recommendation and a hearing check-in.
+A Screen Time style app for your ears. It shows how much sound exposure you have used this week, how your listening is changing, and when a small break or lower volume could help.
 
-## Product principle
+## How it works
 
-Listening time alone is a poor proxy for risk. Hearing Time is designed around sound dose, which combines loudness and duration. The prototype uses illustrative values and does not measure a user's actual headphone output.
+Hearing Time looks at listening time and estimated loudness together instead of only counting hours. The dashboard gives you a weekly sound allowance, a simple exposure graph, a quick suggestion and a check-in for ringing or muffled hearing.
 
-## Run locally
+This first version is a visual MVP. The numbers are illustrative until real device and headphone integrations are added.
 
-Open `index.html` in a browser, or run `python3 -m http.server 8080` and visit `http://localhost:8080`.
+## Run it
 
-## Roadmap
+Open `index.html` or run `python3 -m http.server 8080` and visit `http://localhost:8080`.
 
-- Add real iOS/Android exposure integrations where platform APIs permit
-- Calibrate supported headphones and devices
-- Store daily dose locally with export and delete controls
-- Add quiet-break preferences and notification scheduling
-- Validate the dose model with an audiologist
+## Coming next
 
-## Safety
+- Real iOS and Android listening data
+- Better headphone calibration
+- Quiet-break reminders
+- Local history and export
 
-This product does not diagnose hearing loss. Users with persistent ringing, muffled hearing, pain or sudden hearing changes should seek professional medical advice.
+Hearing Time does not diagnose hearing loss. Persistent ringing, muffled hearing, pain or sudden hearing changes should be checked by a hearing professional.
