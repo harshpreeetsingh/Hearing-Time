@@ -1,6 +1,8 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Hearing Time helps you understand your weekly sound exposure." />
@@ -14,11 +16,11 @@
   <main class="shell">
     <header class="topbar"><div class="brand"><span class="brand-mark">◒</span><span>Hearing Time</span></div><button class="icon-btn" id="settings" aria-label="Toggle calm mode" aria-pressed="false">☼</button></header>
     <section class="hero"><div><p class="eyebrow">YOUR SOUND HEALTH</p><h1>Listen freely.<br><em>Protect quietly.</em></h1><p class="sub">Your ears rarely warn you in the moment. Hearing Time turns volume and duration into one simple weekly picture.</p></div><div class="orb"><span id="doseText">22%</span><small>weekly dose</small></div></section>
-    <section class="card dose-card"><div class="card-head"><div><p class="label">THIS WEEK</p><h2>Sound allowance</h2></div><span class="status"><i></i>On track</span></div><div class="progress"><span style="width:22%"></span></div><div class="dose-meta"><span><strong>8h 48m</strong><small>used</small></span><span><strong>31h 12m</strong><small>remaining</small></span><span><strong>~78 dB</strong><small>average</small></span></div></section>
+    <section class="card dose-card"><div class="card-head"><div><p class="label">SAMPLE WEEK</p><h2>Sound allowance</h2></div><span class="status"><i></i>On track</span></div><div class="progress"><span style="width:22%"></span></div><div class="dose-meta"><span><strong>8h 48m</strong><small>used</small></span><span><strong>31h 12m</strong><small>remaining</small></span><span><strong>~78 dB</strong><small>average</small></span></div></section>
     <section class="stats"><div class="card stat"><span class="stat-icon">◷</span><p class="label">TODAY</p><strong>1h 42m</strong><small>Listening time</small></div><div class="card stat"><span class="stat-icon">⌁</span><p class="label">BEST DAY</p><strong>Monday</strong><small>14% of allowance</small></div></section>
     <section class="card chart-card"><div class="card-head"><div><p class="label">EXPOSURE TREND</p><h2>Stay in the green</h2></div><button class="week-btn">7 days⌄</button></div><div class="chart"><div class="grid"><i></i><i></i><i></i><i></i></div><svg viewBox="0 0 500 150" preserveAspectRatio="none" aria-label="Weekly sound exposure chart"><path class="area" d="M0 124 C40 120 55 80 90 94 S140 120 170 90 S210 75 250 105 S300 100 330 65 S380 80 410 72 S460 38 500 50 V150 H0Z"/><path class="line" d="M0 124 C40 120 55 80 90 94 S140 120 170 90 S210 75 250 105 S300 100 330 65 S380 80 410 72 S460 38 500 50"/></svg><div class="days"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div></div></section>
     <section class="tip"><span>✦</span><div><strong>One small move</strong><p>Noise cancellation can help you listen at a lower volume in busy places.</p></div><button aria-label="Dismiss">×</button></section>
-    <footer><p>Hearing Time estimates exposure. It does not diagnose hearing loss.</p><button id="checkin">Take a quick check-in →</button></footer>
+    <footer><p>Demo values only. This page does not measure your device audio. It does not diagnose hearing loss.</p><button id="checkin">Take a quick check-in →</button></footer>
     <dialog id="checkinDialog" aria-labelledby="checkinTitle"><button class="dialog-close" aria-label="Close">×</button><p class="eyebrow">30 SECOND CHECK-IN</p><h2 id="checkinTitle">How do your ears feel today?</h2><p class="dialog-copy">A quick reflection can help you notice patterns before they become habits.</p><div class="checkin-options"><button data-answer="good">Feeling good</button><button data-answer="tired">A little tired</button><button data-answer="ringing">Ringing or muffled</button></div><p class="dialog-result" role="status"></p></dialog>
   </main><script src="app.js"></script>
 </body></html>
