@@ -20,3 +20,7 @@ Open `index.html` or run `python3 -m http.server 8080` and visit `http://localho
 - Local history and export
 
 Hearing Time does not diagnose hearing loss. Persistent ringing, muffled hearing, pain or sudden hearing changes should be checked by a hearing professional.
+
+## Community
+
+[Join the Discord](https://discord.gg/yzRuSd8bgT) for setup help, troubleshooting and ideas. Mention **Hearing-Time** in **#app-support**. Use GitHub Issues for reproducible bugs and report security concerns privately.
